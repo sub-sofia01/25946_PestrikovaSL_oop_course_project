@@ -1,0 +1,30 @@
+PROJECT_NAME            = "Electronic Gradebook"
+PROJECT_NUMBER          = "1.0"
+PROJECT_BRIEF           = "Electronic Student Progress Journal"
+
+OUTPUT_LANGUAGE         = English
+INPUT_ENCODING          = UTF-8
+OUTPUT_DIRECTORY        = ./docs
+
+INPUT                   = lib main.cpp mainwindow.cpp
+FILE_PATTERNS           = *.cpp *.h
+RECURSIVE               = YES
+
+EXCLUDE                 = tests build _deps
+EXCLUDE_PATTERNS        = */tests/* */build/* */_deps/*
+
+EXTRACT_ALL             = YES
+EXTRACT_PRIVATE         = NO
+EXTRACT_STATIC          = YES
+EXTRACT_LOCAL_CLASSES   = YES
+EXTRACT_LOCAL_METHODS   = YES
+HIDE_UNDOC_MEMBERS      = NO
+HIDE_UNDOC_CLASSES      = NO
+
+HAVE_DOT                = NO
+CLASS_DIAGRAMS          = YES
+CALL_GRAPH              = NO
+CALLER_GRAPH            = NO
+
+GENERATE_HTML           = YES
+GENERATE_LATEX          = NO

@@ -1,0 +1,22 @@
+var searchData=
+[
+  ['_7ecourseworkgrade_0',['~CourseworkGrade',['../classCourseworkGrade.html#af8b1d65204c8397afc8f63026ef96973',1,'CourseworkGrade']]],
+  ['_7edatabasemanager_1',['~DatabaseManager',['../classDatabaseManager.html#ae9b3a5da1e04fbb00faf8a034da1d063',1,'DatabaseManager']]],
+  ['_7edatastorage_2',['~DataStorage',['../classDataStorage.html#ab1f4ce2539386685217510f03daf3561',1,'DataStorage']]],
+  ['_7eexamgrade_3',['~ExamGrade',['../classExamGrade.html#a9175699b8a82889cdf7a64ed4a65ccd2',1,'ExamGrade']]],
+  ['_7egrade_4',['~Grade',['../classGrade.html#a1d9f19688c7819bc702f1dd8ee64cdea',1,'Grade']]],
+  ['_7egradeservice_5',['~GradeService',['../classGradeService.html#a22315c322c5bf6ae1e38d142cc186817',1,'GradeService']]],
+  ['_7egroup_6',['~Group',['../classGroup.html#aa4f6f08c5d3fb8b68ac2230da369368a',1,'Group']]],
+  ['_7egroupreport_7',['~GroupReport',['../classGroupReport.html#a7729308b47c50bf760243a6bea179fb7',1,'GroupReport']]],
+  ['_7ejournal_8',['~Journal',['../classJournal.html#a67c160d52d72f39d5256608327673daf',1,'Journal']]],
+  ['_7elabgrade_9',['~LabGrade',['../classLabGrade.html#a3ab8277ba593dbca70afacd5812bf79a',1,'LabGrade']]],
+  ['_7eperson_10',['~Person',['../classPerson.html#a22234d7de3132c581406f040196eef44',1,'Person']]],
+  ['_7ereport_11',['~Report',['../classReport.html#a2eac387abdee59688b6af08f17e39521',1,'Report']]],
+  ['_7ereportservice_12',['~ReportService',['../classReportService.html#a12c71ab6baad0a47c333f1a52a36db4f',1,'ReportService']]],
+  ['_7estudent_13',['~Student',['../classStudent.html#a8d86046240e77b02d6c8ab32c3082b64',1,'Student']]],
+  ['_7estudentreport_14',['~StudentReport',['../classStudentReport.html#a108506bb03e9787fa41cdc2963a44903',1,'StudentReport']]],
+  ['_7esubject_15',['~Subject',['../classSubject.html#a829e5003164420b00d57e27a0981f865',1,'Subject']]],
+  ['_7esubjectreport_16',['~SubjectReport',['../classSubjectReport.html#a372af67cc12a35e2e7c0eaa22fb59c7b',1,'SubjectReport']]],
+  ['_7eteacher_17',['~Teacher',['../classTeacher.html#a9fcf21bbd6e0dbbb1b5494904d4114c7',1,'Teacher']]],
+  ['_7etestgrade_18',['~TestGrade',['../classTestGrade.html#a420275b73a8426fdd5a98fe081611618',1,'TestGrade']]]
+];

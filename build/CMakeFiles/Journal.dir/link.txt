@@ -1,0 +1,3 @@
+D:\Programs\CMake\bin\cmake.exe -E rm -f CMakeFiles\Journal.dir/objects.a
+D:\Programs\Qt\Tools\mingw1510_64\bin\ar.exe qc CMakeFiles\Journal.dir/objects.a @CMakeFiles\Journal.dir\objects1.rsp
+D:\Programs\Qt\Tools\mingw1510_64\bin\c++.exe  --coverage -fprofile-arcs -ftest-coverage -g  --coverage -Wl,--whole-archive CMakeFiles\Journal.dir/objects.a -Wl,--no-whole-archive -o Journal.exe -Wl,--out-implib,libJournal.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Journal.dir\linkLibs.rsp

@@ -1,0 +1,3 @@
+D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate.dir
+D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-subbuild/CMakeFiles/edit_cache.dir
+D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-subbuild/CMakeFiles/rebuild_cache.dir

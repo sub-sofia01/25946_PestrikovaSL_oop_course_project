@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/JournalTests.dir/JournalTests_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/JournalTests.dir/JournalTests_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_grade.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_grade.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_grade_service.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_grade_service.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_group.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_group.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_group_report.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_group_report.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_journal.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_journal.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_main.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_main.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_report_service.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_report_service.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_student.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_student.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_student_report.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_student_report.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_subject.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_subject.cpp.obj.d"
+  "CMakeFiles/JournalTests.dir/tests/test_subject_report.cpp.obj"
+  "CMakeFiles/JournalTests.dir/tests/test_subject_report.cpp.obj.d"
+  "CMakeFiles/JournalTests_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/JournalTests_autogen.dir/ParseCache.txt"
+  "JournalTests_autogen"
+  "JournalTests.exe"
+  "JournalTests.exe.manifest"
+  "JournalTests.pdb"
+  "JournalTests_autogen/mocs_compilation.cpp"
+  "JournalTests_autogen/timestamp"
+  "libJournalTests.dll.a"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/JournalTests.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

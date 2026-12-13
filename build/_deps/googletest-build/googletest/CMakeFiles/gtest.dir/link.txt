@@ -1,0 +1,2 @@
+D:\Programs\Qt\Tools\mingw1510_64\bin\ar.exe qc ..\..\..\lib\libgtest.a CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.obj "CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+D:\Programs\Qt\Tools\mingw1510_64\bin\ranlib.exe ..\..\..\lib\libgtest.a

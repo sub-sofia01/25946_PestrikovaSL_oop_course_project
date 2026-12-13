@@ -1,0 +1,84 @@
+{
+	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
+	"BUILD_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/gmock_autogen",
+	"CMAKE_BINARY_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock",
+	"CMAKE_EXECUTABLE" : "D:/Programs/CMake/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock/CMakeLists.txt",
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock/cmake/gmock.pc.in",
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock/cmake/gmock_main.pc.in"
+	],
+	"CMAKE_SOURCE_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/gmock_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "gmock_autogen/timestamp",
+	"HEADERS" : [],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/gmock_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/gmock_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : [],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock/include",
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock",
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googletest/include",
+		"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googletest",
+		"D:/Programs/Qt/Tools/mingw1510_64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/c++",
+		"D:/Programs/Qt/Tools/mingw1510_64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/c++/x86_64-w64-mingw32",
+		"D:/Programs/Qt/Tools/mingw1510_64/lib/gcc/x86_64-w64-mingw32/15.1.0/include/c++/backward",
+		"D:/Programs/Qt/Tools/mingw1510_64/lib/gcc/x86_64-w64-mingw32/15.1.0/include",
+		"D:/Programs/Qt/Tools/mingw1510_64/lib/gcc/x86_64-w64-mingw32/15.1.0/include-fixed",
+		"D:/Programs/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"D:/Programs/Qt/Tools/mingw1510_64/bin/c++.exe",
+		"-std=c++17",
+		"-w",
+		"-dM",
+		"-E",
+		"D:/Programs/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/gmock_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "D:/Programs/Qt/6.12.1/mingw_64/bin/moc.exe",
+	"QT_UIC_EXECUTABLE" : "",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 12,
+	"SETTINGS_FILE" : "D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[
+			"D:/Study_NSU/3_semester/OOP_basics/test/Journal/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+			"Mu",
+			null
+		]
+	],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
